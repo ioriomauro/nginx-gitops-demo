@@ -16,7 +16,7 @@ spec:
         app.kubernetes.io/name: web
     spec:
       containers:
-      - image: nginx:1.31.10
+      - image: nginx:1.31.11
         name: nginx
         ports:
         - containerPort: 80
